@@ -39,12 +39,16 @@ Answer the following:
 Answer the following:
 
 * My three Platforms (CPE's) (please provide both a link and a common name/version):
-  1. [cpe:2.3:a:microsoft:outlook:-:*:*:*:*:*:*:](https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&isCpeNameSearch=true&seach_type=all&query=cpe:2.3:a:microsoft:outlook:-:*:*:*:*:*:*:*)
-  2. [cpe:2.3:a:jpmorganchase:chase_mobile:2.7:-:*:*:*:android:*:](https://nvd.nist.gov/products/cpe/detail/64E92BC8-73C4-4FCB-9BAB-3F87077DA2AC?namingFormat=2.3&orderBy=CPEURI&keyword=CHASE&status=FINAL) 
-  3. [cpe:2.3:a:c\/c\+\+_advanced_lint_project:c\/c\+\+_advanced_lint:0.0.1:*:*:*:*:visual_studio_code:*:*](https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&isCpeNameSearch=true&seach_type=all&query=cpe:2.3:a:c%5C/c%5C%2B%5C%2B_advanced_lint_project:c%5C/c%5C%2B%5C%2B_advanced_lint:0.0.1:*:*:*:*:visual_studio_code:*:*)
+  1. [cpe:2.3:a:zoom:zoom_plugin_for_microsoft_outlook:4.6.48723.0311:*:*:*:*:windows:*:*](https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&isCpeNameSearch=true&seach_type=all&query=cpe:2.3:a:zoom:zoom_plugin_for_microsoft_outlook:4.6.48723.0311:*:*:*:*:windows:*:*)
+  2. [cpe:2.3:a:microsoft:windows_subsystem_for_linux:0.63.4:*:*:*:*:visual_studio_code:*:*](https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&isCpeNameSearch=true&seach_type=all&query=cpe:2.3:a:microsoft:windows_subsystem_for_linux:0.63.4:*:*:*:*:visual_studio_code:*:*) 
+  3. [cpe:2.3:a:jpmorganchase:chase_mobile:-:-:*:*:*:android:*:](https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&isCpeNameSearch=true&seach_type=all&query=cpe:2.3:a:jpmorganchase:chase_mobile:-:-:*:*:*:android:*:*)
 * Why might having the CPE lookup for your most critical software be important
   for an organization to mitigate risk?
+* **ANS:** You can evaluate which threat is more critical with the help of CPE, and then you can plan accordingly. You can allocate limited resources according to the severity of the threat.
+
+  Checking CPE can help you determine which version has vulnerabilities and whether you have that version. If you do, you should update it or take steps to mitigate the risk.
 * Which CPE has the most CVE's since Jan 1, 2023?  How many?
+* **ANS:** 
 * What is the highest CVSS score of any 2024 CVE related to one of your CPE's?  Link the CVE.
 
 * My three vulnerabilities (CVE's) (please provide both a link and a common name, a CVSS score, and a summary of each):
