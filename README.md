@@ -32,16 +32,16 @@ Answer the following:
   However, if they suspect something suspicious is going on, they can ask me to appear in person to confirm my identity. This could be a potential vulnerability where an attacker might exploit
   the situation if they can convince the CaTS employee that they are me, thereby resetting my password and gaining control of everything.
   
-
+---
 
 ### Task 2: Platform Inventory
 
 Answer the following:
 
 * My three Platforms (CPE's) (please provide both a link and a common name/version):
-  1. [first cpe common name](www.first-cpe-link.com)
-  2. [second cpe](second.com) 
-  3. [third cpe](thrid.com)
+  1. [cpe:2.3:a:microsoft:outlook:-:*:*:*:*:*:*:](https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&isCpeNameSearch=true&seach_type=all&query=cpe:2.3:a:microsoft:outlook:-:*:*:*:*:*:*:*)
+  2. [cpe:2.3:a:jpmorganchase:chase_mobile:2.7:-:*:*:*:android:*:](https://nvd.nist.gov/products/cpe/detail/64E92BC8-73C4-4FCB-9BAB-3F87077DA2AC?namingFormat=2.3&orderBy=CPEURI&keyword=CHASE&status=FINAL) 
+  3. [cpe:2.3:a:c\/c\+\+_advanced_lint_project:c\/c\+\+_advanced_lint:0.0.1:*:*:*:*:visual_studio_code:*:*](https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&isCpeNameSearch=true&seach_type=all&query=cpe:2.3:a:c%5C/c%5C%2B%5C%2B_advanced_lint_project:c%5C/c%5C%2B%5C%2B_advanced_lint:0.0.1:*:*:*:*:visual_studio_code:*:*)
 * Why might having the CPE lookup for your most critical software be important
   for an organization to mitigate risk?
 * Which CPE has the most CVE's since Jan 1, 2023?  How many?
