@@ -8,17 +8,31 @@
 Answer the following:
 
 * What are all CIDR's in use in your home network?
+* **ANS:** CIDR NOTATION:/20
 * List all IP addresses that respond to a basic nmap scan [ALTERNATIVE: manually count ALL TCP/IP devices you own and mulitply by the number of people living within your building or a 500ft radius (whichever is bigger).]
+* **ANS:**1650
 * Can you identify all devices on your network? [ALTERNATIVE: what would the CIDR need to be to house the above number of devices?]
+* **ANS:**THE CIDR needed to house 1650  will be /21 which can house 2048 devices.
 * How many online accounts and social media platforms are you on
   that hold non-trivial data about you?
+* **ANS:** 5
 * How many of these are critical for your organizations business goals?
+* **ANS:** 3
 * Do you know the Authentication policies of these critical accounts?
   * List all primary and secondary authentication methods for your most 
     important account, including non password related reset options 
     that might be vulnerable to an attacker.
+* **ANS:** The most critical accounts are on Microsoft 365, where I receive all notifications, emails, and updates regarding my university. The primary authentication methods are:
+  Username and password, which are pretty standard. The password must meet full requirements, such as a certain length, including a capital letter. Then comes multi-factor authentication;
+  in my specific case, I have an app downloaded on my cellphone known as Duo Mobile. Whenever someone attempts to log in with my username and password from anywhere, they cannot gain access
+  until I confirm through the app. Alternatively, if the person logging in has a security key, it is also provided in that app.
+  
+  As for secondary and reset options:
+  First, I can contact Computing and Telecommunications Services (CaTS), which, after verifying my name and the last four digits of my SSN, will reset my password and provide me with a new one.
+  However, if they suspect something suspicious is going on, they can ask me to appear in person to confirm my identity. This could be a potential vulnerability where an attacker might exploit
+  the situation if they can convince the CaTS employee that they are me, thereby resetting my password and gaining control of everything.
+  
 
----
 
 ### Task 2: Platform Inventory
 
