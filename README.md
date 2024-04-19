@@ -149,10 +149,26 @@ for all likelihood, impact, and risk fields.
 ### Task 4: Eventually
 
 1. List one other threat event that is likely and of concern to your organization.
+* **ANS:** Exploit software vulnerabilities in internet-facing systems.
 2. Why did you choose this threat event?
-3. Were there any other threat events that your organization should be concerned about?  
+* **ANS:** I selected this threat event due to our organization's heavy reliance on various software platforms and online systems for
+  educational purposes. Exploitation of vulnerabilities in these internet-facing systems could seriously harm us. With a large number of
+  students, faculty, and staff accessing these systems remotely, the potential attack surface is significantly expanded, rendering it an
+  attractive target for adversaries.
+3. Were there any other threat events that your organization should be concerned about?
+* **ANS:** Yes, there are several other threat events that my organization should be concerned about, such as:
+  1:Compromise of user accounts and credentials - This could lead to unauthorized access, data breaches, and potential disruption of operations.
+  2.Malware infections - Malware can spread rapidly within an organization's network, causing data loss, system downtime, and potentially leading
+  to further compromises. 
 4. What are the pros and cons of using a list of threat events such as the one included
    in the NIST 800-20 tables E-2 and E-3?
+* **Ans:** Pros:
+  1.It provides a comprehensive and standardized list of potential threat events, which can help organizations identify risks they might have overlooked.
+  2.Using a standardized list promotes consistency in risk assessments across different organizations and industries.
+  
+  Cons:
+  1.Assessing the likelihood and impact of each threat event can be subjective and may vary depending on the assessor's expertise and perception of risk.
+  2.The list may become outdated over time as new threats emerge, and periodic updates may be required to ensure its relevance.
 
 ---
 
@@ -165,8 +181,28 @@ There are no further questions for task 4.
 ### Task 6: Risky business
 
 1. Add up all numbers in your risk column and list it here:
+* **Ans:** 129
 2. What threat events were hardest to determine the likelihood, and impact for? Why?
-3. What areas would you target for risk mitigation?
-4. What was the hardest part of this assessment (for you) and why?
+* **Ans:** Natural disaster at primary facility:
+  Natural disasters don't happen very often. However, it can be difficult to predict how bad the impact will be if one does occur. The effects could be
+  small inconveniences or they could be extremely damaging and disruptive. This depends on the type of disaster and how severe it is, as well as how
+   prepared and able to recover the organization is.
 
+  Unreadable display:This threat event may seem small, but it can be hard to know how likely it is to happen or how bad the impact could be.
+  The effects depend on things like which systems or devices are affected, how important the displayed information is, and whether the
+  organization can quickly fix the issue or find other ways to access the information.
+3. What areas would you target for risk mitigation?
+* **Ans:** Spear phishing attacks have a high likelihood rating of 8 and a severe potential impact score of 8. This results in a very high overall
+  risk score of 9. Because of these high ratings, spear phishing attacks should be considered a top priority threat to address quickly. Some mitigations
+  could include implementing strong email security measures rated 8 or higher, providing user awareness training rated 8 or higher, and deploying advanced
+  threat detection and response capabilities rated 8 or higher.
+
+  Insider threats from mishandling sensitive information have a moderately high likelihood rating of 7 and could have a significant impact rated as 7. 
+  This results in a high overall risk score of 8. Because of these elevated ratings, insider threats should be an important focus area. Some ways to reduce
+  this risk could include putting strong access controls in place rated 7 or higher, using data loss prevention measures rated 7 or higher, providing employee
+  training and awareness programs rated 7 or higher, and continuously monitoring for insider threat activities rated 7 or higher.
+
+
+4. What was the hardest part of this assessment (for you) and why?
+* **Ans:** The hardest part for me was to understand how to calculate CIDRs. Other than that, typing was also hectic as well.
 
