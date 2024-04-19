@@ -48,26 +48,39 @@ Answer the following:
 
   Checking CPE can help you determine which version has vulnerabilities and whether you have that version. If you do, you should update it or take steps to mitigate the risk.
 * Which CPE has the most CVE's since Jan 1, 2023?  How many?
-* **ANS:** 
+* **ANS:** [cpe:2.3:a:zoom:zoom_plugin_for_microsoft_outlook:4.6.48723.0311:*:*:*:*:windows:*:*](https://nvd.nist.gov/vuln/search/results?form_type=Advanced&results_type=overview&isCpeNameSearch=true&seach_type=all&query=cpe:2.3:a:zoom:zoom_plugin_for_microsoft_outlook:4.6.48723.0311:*:*:*:*:windows:*:*) has 2 CVES which were Last Modified:08/08/2023 and 10/07/2021
 * What is the highest CVSS score of any 2024 CVE related to one of your CPE's?  Link the CVE.
-
+* **ANS:** [CVE-2021-43907](https://nvd.nist.gov/vuln/detail/CVE-2021-43907)
 * My three vulnerabilities (CVE's) (please provide both a link and a common name, a CVSS score, and a summary of each):
 
-##### [first cve common name](www.first-cve-link.com)
+##### [CVE-2021-43907 - Visual Studio Code WSL Extension RCE Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2021-43907)
 
-Description
+Name: VS Code WSL Extension Remote Code Execution
+CVSS score:9.8
+Summary:This serious problem lets attackers from far away run any code they want on computers that have the WSL extension for Visual Studio Code,
+without needing to interact with the user. Users should update this extension right away and make sure all their computer's security measures are current.
 
-##### [second cve common name](www.second-cve-link.com)
+##### [CVE-2022-22782 - Zoom Windows Client Privilege Escalation Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2022-22782)
 
-Description
+Name:Zoom Windows Client Local Privilege Escalation Vulnerability
+CVSS score:7.1
+Summary:This issue affects different Zoom applications on Windows. It lets users on the same computer potentially gain higher access and change system
+files. This vulnerability can be taken advantage of during the repair process of the installer.
 
-##### [third cve common name](www.third-cve-link.com)
+##### [CVE-2012-5810 - Chase Mobile SSL Spoofing Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2012-5810)
 
-Description
+Name:Chase Mobile SSL Spoofing Vulnerability
+CVSS score:5.9
+Summary:The Chase Mobile app for Android did not check if the server names matched the names on their security certificates.
+This mistake could let attackers intercept data by using any valid certificate. The problem was caused by a change to the default security settings in the app.
 
-#### [Top MITRE recon ATT&CK technique](link-to-technique)
+#### [Internal Spearphishing](https://attack.mitre.org/techniques/T1534/)
 
-Description and writeup as to why
+Internal spear phishing is when attackers use hacked email accounts inside a company to trick employees. They send harmful emails from
+email addresses that look like they are from colleagues, which makes the attack more likely to succeed. These attacks usually happen in
+stages, where the first breach leads to more attacks and movement through the company’s network. Attackers send malware in emails that look
+real and may guide employees to fake login pages to steal more login details. Since these emails look like they are from real company accounts,
+it’s hard to spot them. This shows why it’s important for companies to train their staff well on security and to use advanced systems to detect threats.
 
 ---
 
