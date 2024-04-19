@@ -56,21 +56,27 @@ Answer the following:
 ##### [CVE-2021-43907 - Visual Studio Code WSL Extension RCE Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2021-43907)
 
 Name: VS Code WSL Extension Remote Code Execution
+
 CVSS score:9.8
+
 Summary:This serious problem lets attackers from far away run any code they want on computers that have the WSL extension for Visual Studio Code,
 without needing to interact with the user. Users should update this extension right away and make sure all their computer's security measures are current.
 
 ##### [CVE-2022-22782 - Zoom Windows Client Privilege Escalation Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2022-22782)
 
 Name:Zoom Windows Client Local Privilege Escalation Vulnerability
+
 CVSS score:7.1
+
 Summary:This issue affects different Zoom applications on Windows. It lets users on the same computer potentially gain higher access and change system
 files. This vulnerability can be taken advantage of during the repair process of the installer.
 
 ##### [CVE-2012-5810 - Chase Mobile SSL Spoofing Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2012-5810)
 
 Name:Chase Mobile SSL Spoofing Vulnerability
+
 CVSS score:5.9
+
 Summary:The Chase Mobile app for Android did not check if the server names matched the names on their security certificates.
 This mistake could let attackers intercept data by using any valid certificate. The problem was caused by a change to the default security settings in the app.
 
@@ -87,16 +93,23 @@ it’s hard to spot them. This shows why it’s important for companies to train
 ### Task 3: Guess who
 
 * List the top three threat vectors based on how likely they are to exploit your CPE/CVE's above.
-  1. most likely
-  2. 
-  3. least likely
+  1.  Visual Studio Code WSL Extension RCE Vulnerability
+  2.  Zoom Windows Client Privilege Escalation Vulnerability
+  3. Chase Mobile SSL Spoofing Vulnerability
 * Why did you choose these three and rank them as you did?
+* **ANS:** I put them in this order because remote code execution problems are usually the most serious and wanted by attackers.
+They can fully take over a system. Next are privilege escalation issues. They're valuable because they let attackers get more access
+and move around in a network. SSL spoofing problems are also important, but they're usually harder to exploit compared to the other two.
 
+Remember, how risky these issues are depends on different things like the setup of the system, what security measures are there, and what the attacker wants and can do.
 * List the top three threat vectors based on how likely they are to exploit the CWE chosen for your homework.
-  1. most likely
-  2. 
-  3. least likely
+  1. Outsider Threats
+  2. Malicious Software
+  3. Insider Threats
 * Why did you choose these three and rank them as you did?
+* **ANS:** I put outsider threats at the top because they usually have what they need to find and use software weaknesses.
+Malicious software and bugs come next because they can help exploit these weaknesses. Insider threats are also a worry, but
+ they often don't have the same skills and tools as outside groups.
 
 * List the top three threat vectors based on how likely they are to exploit your MITRE ATT&CK Recon technique above.
   1. most likely
@@ -113,23 +126,23 @@ for all likelihood, impact, and risk fields.
 
 | **Threat Event**         | **Likelihood** | **Impact** | **Risk** |
 | ---                      | ---            | ---        | ---      |
-| Network recon            |                |            |          |
-| Network Sniffing         |                |            |          |
-| Spear Phishing           |                |            |          |
-| Exploit IT configuration |                |            |          |
-| Exploit new vulnerability|                |            |          |
-| Denial of Service        |                |            |          |
-| Integrity loss of data   |                |            |          |
-| Unauthorized disclosure  |                |            |          |
-| Obtain sensitive data    |                |            |          |
-| Obfuscate actions        |                |            |          |
+| Network recon            |               7|           6|         8|
+| Network Sniffing         |               5|           7|         7|
+| Spear Phishing           |               8|           8|         9|
+| Exploit IT configuration |               6|           7|         8|
+| Exploit new vulnerability|               6|           8|         8|
+| Denial of Service        |               4|           5|         6|
+| Integrity loss of data   |               5|           7|         7|
+| Unauthorized disclosure  |               6|           8|         8|
+| Obtain sensitive data    |               7|           7|         8|
+| Obfuscate actions        |               6|           6|         7|
 | ***non-adversarial***    | ---            | ---        | ---      |
-| Mishandling data         |                |            |          |
-| Communications contention|                |            |          |
-| Unreadable display       |                |            |          |
-| Natural disaster         |                |            |          |
-| Software vulnerability   |                |            |          |
-| Disk Error               |                |            |          |
+| Mishandling data         |               7|           7|         8|
+| Communications contention|               5|           4|         6|
+| Unreadable display       |               3|           2|         4|
+| Natural disaster         |               2|           8|         6|
+| Software vulnerability   |               6|           7|         8|
+| Disk Error               |               4|           4|         5|
 
 ---
 
