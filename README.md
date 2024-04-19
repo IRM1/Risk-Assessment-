@@ -157,17 +157,22 @@ for all likelihood, impact, and risk fields.
   attractive target for adversaries.
 3. Were there any other threat events that your organization should be concerned about?
 * **ANS:** Yes, there are several other threat events that my organization should be concerned about, such as:
+
   1:Compromise of user accounts and credentials - This could lead to unauthorized access, data breaches, and potential disruption of operations.
+
   2.Malware infections - Malware can spread rapidly within an organization's network, causing data loss, system downtime, and potentially leading
-  to further compromises. 
+  to further compromises.
+ 
 4. What are the pros and cons of using a list of threat events such as the one included
    in the NIST 800-20 tables E-2 and E-3?
 * **Ans:** Pros:
   1.It provides a comprehensive and standardized list of potential threat events, which can help organizations identify risks they might have overlooked.
+
   2.Using a standardized list promotes consistency in risk assessments across different organizations and industries.
   
   Cons:
   1.Assessing the likelihood and impact of each threat event can be subjective and may vary depending on the assessor's expertise and perception of risk.
+
   2.The list may become outdated over time as new threats emerge, and periodic updates may be required to ensure its relevance.
 
 ---
